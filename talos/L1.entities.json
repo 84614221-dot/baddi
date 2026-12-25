@@ -1,0 +1,1672 @@
+[
+  {
+    "id": "floor",
+    "name": "floor",
+    "tags": [
+      "static",
+      "ground"
+    ],
+    "transform": {
+      "position": [
+        0,
+        -0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        14,
+        0.2,
+        10
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#303540"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "side-1",
+    "name": "side-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -7.1,
+        2,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.2,
+        4,
+        10
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#202535"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "end-1",
+    "name": "end-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        2,
+        -5.1
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        14,
+        4,
+        0.2
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#151B24"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "side1",
+    "name": "side1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        7.1,
+        2,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.2,
+        4,
+        10
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#202535"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "end1",
+    "name": "end1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        2,
+        5.1
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        14,
+        4,
+        0.2
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#151B24"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-0",
+    "name": "mirror-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -4.8,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-1",
+    "name": "mirror-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -3.4,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-2",
+    "name": "mirror-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -2.0,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-3",
+    "name": "mirror-3",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -0.6000000000000005,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-4",
+    "name": "mirror-4",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0.7999999999999998,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-5",
+    "name": "mirror-5",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        2.2,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "mirror-6",
+    "name": "mirror-6",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        3.5999999999999988,
+        1.75,
+        -4.92
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.38,
+        3.3,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#496473"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "locker-0",
+    "name": "locker-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.55,
+        1.1,
+        -3.9
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.85,
+        2.2,
+        0.72
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#344351"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "handle-0",
+    "name": "handle-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.1,
+        1,
+        -3.69
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.06,
+        0.23,
+        0.04
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#A4ABB1",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "mark-0",
+    "name": "mark-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -3.2,
+        0.005,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.01,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#BFC4CA",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "locker-1",
+    "name": "locker-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.55,
+        1.1,
+        -3.15
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.85,
+        2.2,
+        0.72
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#344351"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "handle-1",
+    "name": "handle-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.1,
+        1,
+        -2.94
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.06,
+        0.23,
+        0.04
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#A4ABB1",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "mark-1",
+    "name": "mark-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -1.6,
+        0.005,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.01,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#BFC4CA",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "locker-2",
+    "name": "locker-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.55,
+        1.1,
+        -2.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.85,
+        2.2,
+        0.72
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#344351"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "handle-2",
+    "name": "handle-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.1,
+        1,
+        -2.19
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.06,
+        0.23,
+        0.04
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#A4ABB1",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "mark-2",
+    "name": "mark-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0.0,
+        0.005,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.01,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#BFC4CA",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "locker-3",
+    "name": "locker-3",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.55,
+        1.1,
+        -1.65
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.85,
+        2.2,
+        0.72
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#344351"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "handle-3",
+    "name": "handle-3",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.1,
+        1,
+        -1.44
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.06,
+        0.23,
+        0.04
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#A4ABB1",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "mark-3",
+    "name": "mark-3",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        1.6,
+        0.005,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.01,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#BFC4CA",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "locker-4",
+    "name": "locker-4",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.55,
+        1.1,
+        -0.8999999999999999
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.85,
+        2.2,
+        0.72
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#344351"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "handle-4",
+    "name": "handle-4",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.1,
+        1,
+        -0.69
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.06,
+        0.23,
+        0.04
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#A4ABB1",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "mark-4",
+    "name": "mark-4",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        3.2,
+        0.005,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.48,
+        0.01,
+        0.08
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#BFC4CA",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "center-1",
+    "name": "center-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        0.014,
+        0.4
+      ],
+      "rotation": [
+        0,
+        -0.3826834323650898,
+        0,
+        0.9238795325112867
+      ],
+      "scale": [
+        0.82,
+        0.01,
+        0.07
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#ED3958",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "center1",
+    "name": "center1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        0.014,
+        0.4
+      ],
+      "rotation": [
+        0,
+        0.3826834323650898,
+        0,
+        0.9238795325112867
+      ],
+      "scale": [
+        0.82,
+        0.01,
+        0.07
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#ED3958",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "table",
+    "name": "table",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6.3,
+        0.46,
+        1.3
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.25,
+        0.92,
+        2.2
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#453A39"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "cup-0",
+    "name": "cup-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6,
+        0.99,
+        0.65
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.14,
+        0.09
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#E3DACF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "cup-1",
+    "name": "cup-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6,
+        0.99,
+        0.97
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.14,
+        0.09
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#E3DACF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "cup-2",
+    "name": "cup-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6,
+        0.99,
+        1.29
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.14,
+        0.09
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#E3DACF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "cup-3",
+    "name": "cup-3",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6,
+        0.99,
+        1.6099999999999999
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.14,
+        0.09
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#E3DACF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "cup-4",
+    "name": "cup-4",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        -6,
+        0.99,
+        1.9300000000000002
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.09,
+        0.14,
+        0.09
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#E3DACF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "speaker",
+    "name": "speaker",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        4.15,
+        0.76,
+        -4.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1,
+        1.52,
+        0.85
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#10131D"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "radio",
+    "name": "radio",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        4.15,
+        1.72,
+        -4.4
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.82,
+        0.4,
+        0.42
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#75777D"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "exit",
+    "name": "exit",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        5.85,
+        1.2,
+        -4.91
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        1.52,
+        2.4,
+        0.14
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#742637"
+      },
+      {
+        "type": "collider",
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "type": "rigidbody",
+        "kind": "static"
+      }
+    ]
+  },
+  {
+    "id": "exit-sign",
+    "name": "exit-sign",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        5.85,
+        2.67,
+        -4.85
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        0.78,
+        0.28,
+        0.1
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#FF2746",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "tube-0",
+    "name": "tube-0",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        3.7,
+        -3
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        3,
+        0.07,
+        0.22
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#DEF9FF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "tube-1",
+    "name": "tube-1",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        3.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        3,
+        0.07,
+        0.22
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#DEF9FF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "tube-2",
+    "name": "tube-2",
+    "tags": [
+      "static"
+    ],
+    "transform": {
+      "position": [
+        0,
+        3.7,
+        3
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ],
+      "scale": [
+        3,
+        0.07,
+        0.22
+      ]
+    },
+    "components": [
+      {
+        "type": "mesh",
+        "asset": "cube",
+        "color": "#DEF9FF",
+        "colliderMode": "none"
+      }
+    ]
+  },
+  {
+    "id": "key-light",
+    "name": "key-light",
+    "tags": [],
+    "transform": {
+      "position": [
+        0,
+        4,
+        0
+      ],
+      "rotation": [
+        -0.5,
+        0,
+        0,
+        0.8660254037844386
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "components": [
+      {
+        "type": "light",
+        "kind": "directional",
+        "color": "#C6E8FF",
+        "intensity": 1
+      }
+    ]
+  }
+]

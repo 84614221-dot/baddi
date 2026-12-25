@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENCORE: 00:00 ｜安可：零時</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<div id="room"></div><div id="shade"></div>
+<header><span><i></i> MIRA &nbsp; / &nbsp; CAM 01 <span class="version">v0.7</span></span><nav><button id="sound" aria-label="切換音效"></button>
+<button id="settings" aria-label="設定" title="設定 (Esc)"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6H9M13 6H21M3 12H14M18 12H21M3 18H6M10 18H21"/><circle cx="11" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="18" r="2"/></svg>設定</button></nav></header>
+<dialog id="preferences" aria-labelledby="pref-title">
+<small>ENCORE　 /　 v0.7</small><h2 id="pref-title">遊戲設定</h2>
+<label class="intensity">音樂恐怖程度<select id="dread"><option value="0">低 · 空靈</option><option value="1">中 · 不安</option><option value="2">高 · 失諧</option></select></label>
+<label class="intensity">畫面恐怖程度<select id="haunt"><option value="0">低 · 清晰</option><option value="1">中 · 薄霧</option><option value="2">高 · 鬼影</option></select></label>
+<label>背景音樂 <output for="ambient"></output><input id="ambient" type="range" min="0" max="100"></label>
+<label>舞蹈音樂 <output for="music"></output><input id="music" type="range" min="0" max="100"></label>
+<label>音效音量 <output for="effects"></output><input id="effects" type="range" min="0" max="100"></label>
+<label>畫面亮度 <output for="brightness"></output><input id="brightness" type="range" min="70" max="150"></label>
+<label>監視器掃描線 <input type="checkbox" id="scan"></label>
+<label>減少動態效果 <input type="checkbox" id="calm"></label>
+<p id="pref-note"></p>
+<div class="actions"><button class="primary" id="resume">繼續遊戲</button><button id="reset-pref">恢復預設</button><button id="home">回到主畫面</button></div>
+</dialog>
+<main></main>
+<script src="ambience.js"></script><script src="dance.js"></script><script src="chapters.js"></script>
+<script src="game.js"></script>
+</body></html>
